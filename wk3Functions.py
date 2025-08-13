@@ -5,9 +5,9 @@ def calculate_discount (price, discount_percent):
    if discount_percent >= 20:
         discount = price * discount_percent / 100
         final_price = price - discount
-        return final_price
+        return f"Price after discount: {final_price}"
    else:
-        return price
+        return f"Price: {price}"
 
 # the user inputs the price and discount percentage
 price = float(input("Enter the original price: "))
